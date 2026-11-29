@@ -1,20 +1,6 @@
 {
- "actualizado": "2026-11-29T05:21:55Z",
- "granos_ros": {
-  "fecha": "26/11/2026",
-  "fecha_prev": "25/11/2026",
-  "moneda": "ARS/t",
-  "soja": 570000.0,
-  "soja_prev": 574700.0,
-  "sorgo": null,
-  "sorgo_prev": null,
-  "girasol": null,
-  "girasol_prev": null,
-  "trigo": 297000.0,
-  "trigo_prev": 303000.0,
-  "maiz": 270725.0,
-  "maiz_prev": 271000.0
- },
+ "actualizado": "2026-11-29T06:29:58Z",
+ "granos_ros": null,
  "futuros": {
   "wti": 83.33,
   "wti_pct": -0.42,
