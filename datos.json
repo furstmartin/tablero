@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-07T02:27:18Z",
+ "actualizado": "2026-12-07T03:27:39Z",
  "granos_ros": {
   "fecha": "03/12/2026",
   "fecha_prev": "02/12/2026",
@@ -16,18 +16,18 @@
   "maiz_prev": 282660.0
  },
  "futuros": {
-  "wti": 84.17,
-  "wti_pct": 1.23,
-  "brent": 92.84,
-  "brent_pct": 1.32,
-  "algodon": 89.31,
-  "algodon_pct": 0.04,
-  "soja_cbot": 462.6,
-  "soja_cbot_pct": 0.08,
-  "maiz_cbot": 181.7,
-  "maiz_cbot_pct": 0.27,
-  "trigo_cbot": 229.8,
-  "trigo_cbot_pct": -0.13
+  "wti": 84.16,
+  "wti_pct": 1.21,
+  "brent": 92.75,
+  "brent_pct": 1.22,
+  "algodon": 89.27,
+  "algodon_pct": null,
+  "soja_cbot": 461.9,
+  "soja_cbot_pct": -0.08,
+  "maiz_cbot": 181.9,
+  "maiz_cbot_pct": 0.38,
+  "trigo_cbot": 229.6,
+  "trigo_cbot_pct": -0.21
  },
  "bonos_usa": {
   "y2": 4.86,
@@ -724,61 +724,6 @@
    "fecha": "2026-12-04"
   }
  },
- "ipim": {
-  "serie": [
-   {
-    "fecha": "2018-11-01",
-    "valor": 0.1
-   },
-   {
-    "fecha": "2018-12-01",
-    "valor": 1.3
-   },
-   {
-    "fecha": "2019-01-01",
-    "valor": 0.6
-   },
-   {
-    "fecha": "2019-02-01",
-    "valor": 3.4
-   },
-   {
-    "fecha": "2019-03-01",
-    "valor": 4.1
-   },
-   {
-    "fecha": "2019-04-01",
-    "valor": 4.6
-   },
-   {
-    "fecha": "2019-05-01",
-    "valor": 4.9
-   },
-   {
-    "fecha": "2019-06-01",
-    "valor": 1.7
-   },
-   {
-    "fecha": "2019-07-01",
-    "valor": 0.1
-   },
-   {
-    "fecha": "2019-08-01",
-    "valor": 11.2
-   },
-   {
-    "fecha": "2019-09-01",
-    "valor": 4.2
-   },
-   {
-    "fecha": "2019-10-01",
-    "valor": 1176.8
-   }
-  ],
-  "ultimo": {
-   "fecha": "2019-10-01",
-   "valor": 1176.8
-  }
- },
+ "ipim": null,
  "novillo": null
 }
