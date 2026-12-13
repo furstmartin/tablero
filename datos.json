@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-13T15:23:00Z",
+ "actualizado": "2026-12-13T16:24:38Z",
  "granos_ros": {
   "fecha": "10/12/2026",
   "fecha_prev": "09/12/2026",
@@ -22,8 +22,8 @@
   "brent_pct": -6.31,
   "algodon": 92.23,
   "algodon_pct": 1.03,
-  "soja_cbot": null,
-  "soja_cbot_pct": null,
+  "soja_cbot": 463.6,
+  "soja_cbot_pct": -0.55,
   "maiz_cbot": 175.0,
   "maiz_cbot_pct": -0.45,
   "trigo_cbot": 220.5,
