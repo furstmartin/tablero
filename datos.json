@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-16T21:20:48Z",
+ "actualizado": "2026-12-16T22:21:46Z",
  "granos_ros": {
   "fecha": "15/12/2026",
   "fecha_prev": "14/12/2026",
@@ -16,10 +16,10 @@
   "maiz_prev": 292000.0
  },
  "futuros": {
-  "wti": 78.87,
-  "wti_pct": 3.67,
-  "brent": 86.64,
-  "brent_pct": 4.17,
+  "wti": 78.72,
+  "wti_pct": 3.47,
+  "brent": 86.46,
+  "brent_pct": 3.96,
   "algodon": 89.42,
   "algodon_pct": -0.94,
   "soja_cbot": 453.6,
