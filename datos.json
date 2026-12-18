@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-18T01:22:34Z",
+ "actualizado": "2026-12-18T02:23:19Z",
  "granos_ros": {
   "fecha": "16/12/2026",
   "fecha_prev": "15/12/2026",
@@ -16,18 +16,18 @@
   "maiz_prev": 291700.0
  },
  "futuros": {
-  "wti": 81.0,
-  "wti_pct": -0.63,
-  "brent": 89.16,
-  "brent_pct": -0.56,
-  "algodon": 89.65,
-  "algodon_pct": null,
-  "soja_cbot": 462.1,
-  "soja_cbot_pct": 0.04,
-  "maiz_cbot": 173.8,
-  "maiz_cbot_pct": null,
-  "trigo_cbot": 217.4,
-  "trigo_cbot_pct": -0.05
+  "wti": 81.33,
+  "wti_pct": -0.22,
+  "brent": 89.46,
+  "brent_pct": -0.22,
+  "algodon": 90.29,
+  "algodon_pct": 0.71,
+  "soja_cbot": 464.8,
+  "soja_cbot_pct": 0.62,
+  "maiz_cbot": 174.2,
+  "maiz_cbot_pct": 0.23,
+  "trigo_cbot": 217.8,
+  "trigo_cbot_pct": 0.14
  },
  "bonos_usa": {
   "y2": 4.81,
@@ -162,10 +162,6 @@
   ]
  },
  "riesgo_serie": [
-  {
-   "valor": 472,
-   "fecha": "2026-08-13"
-  },
   {
    "valor": 480,
    "fecha": "2026-08-14"
@@ -521,6 +517,10 @@
   {
    "valor": 877,
    "fecha": "2026-12-16"
+  },
+  {
+   "valor": 816,
+   "fecha": "2026-12-17"
   }
  ],
  "bonos_arg": {
