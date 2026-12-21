@@ -1,33 +1,33 @@
 {
- "actualizado": "2026-12-21T12:26:03Z",
+ "actualizado": "2026-12-21T13:21:28Z",
  "granos_ros": {
-  "fecha": "17/12/2026",
-  "fecha_prev": "16/12/2026",
+  "fecha": "18/12/2026",
+  "fecha_prev": "17/12/2026",
   "moneda": "ARS/t",
-  "soja": 560000.0,
-  "soja_prev": 555000.0,
+  "soja": 570000.0,
+  "soja_prev": 560000.0,
   "sorgo": null,
   "sorgo_prev": null,
   "girasol": null,
   "girasol_prev": null,
-  "trigo": 322000.0,
-  "trigo_prev": 330000.0,
-  "maiz": 289800.0,
-  "maiz_prev": 290000.0
+  "trigo": 323000.0,
+  "trigo_prev": 322000.0,
+  "maiz": 290700.0,
+  "maiz_prev": 289800.0
  },
  "futuros": {
-  "wti": 81.7,
-  "wti_pct": 0.55,
-  "brent": 90.21,
-  "brent_pct": 0.21,
-  "algodon": 90.99,
-  "algodon_pct": -0.9,
-  "soja_cbot": 476.1,
-  "soja_cbot_pct": 2.11,
-  "maiz_cbot": 176.9,
-  "maiz_cbot_pct": 1.81,
-  "trigo_cbot": 219.7,
-  "trigo_cbot_pct": 1.36
+  "wti": 81.99,
+  "wti_pct": 0.91,
+  "brent": 90.29,
+  "brent_pct": 0.3,
+  "algodon": 91.12,
+  "algodon_pct": -0.76,
+  "soja_cbot": 476.4,
+  "soja_cbot_pct": 2.17,
+  "maiz_cbot": 177.4,
+  "maiz_cbot_pct": 2.1,
+  "trigo_cbot": 220.4,
+  "trigo_cbot_pct": 1.68
  },
  "bonos_usa": {
   "y2": 4.81,
@@ -625,11 +625,15 @@
     {
      "fecha": "2026-12-17",
      "v": 87200.0
+    },
+    {
+     "fecha": "2026-12-21",
+     "v": 8670.0
     }
    ],
-   "ultimo": 87200.0,
-   "prev": 85130.0,
-   "fecha": "2026-12-17"
+   "ultimo": 8670.0,
+   "prev": 87200.0,
+   "fecha": "2026-12-21"
   },
   "GD30": {
    "serie": [
@@ -732,11 +736,15 @@
     {
      "fecha": "2026-12-17",
      "v": 89810.0
+    },
+    {
+     "fecha": "2026-12-21",
+     "v": 89620.0
     }
    ],
-   "ultimo": 89810.0,
-   "prev": 88120.0,
-   "fecha": "2026-12-17"
+   "ultimo": 89620.0,
+   "prev": 89810.0,
+   "fecha": "2026-12-21"
   }
  },
  "ipim": {
