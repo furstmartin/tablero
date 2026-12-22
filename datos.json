@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-22T10:21:47Z",
+ "actualizado": "2026-12-22T11:21:29Z",
  "granos_ros": {
   "fecha": "18/12/2026",
   "fecha_prev": "17/12/2026",
@@ -16,18 +16,18 @@
   "maiz_prev": 289800.0
  },
  "futuros": {
-  "wti": 82.71,
-  "wti_pct": 1.27,
-  "brent": 91.81,
-  "brent_pct": 1.32,
+  "wti": 82.45,
+  "wti_pct": 0.96,
+  "brent": 91.54,
+  "brent_pct": 1.03,
   "algodon": 89.46,
   "algodon_pct": -0.16,
-  "soja_cbot": 475.4,
-  "soja_cbot_pct": -0.04,
-  "maiz_cbot": 175.7,
-  "maiz_cbot_pct": -0.56,
-  "trigo_cbot": 219.1,
-  "trigo_cbot_pct": -0.18
+  "soja_cbot": 475.6,
+  "soja_cbot_pct": null,
+  "maiz_cbot": 175.8,
+  "maiz_cbot_pct": -0.5,
+  "trigo_cbot": 219.4,
+  "trigo_cbot_pct": -0.04
  },
  "bonos_usa": {
   "y2": 4.86,
